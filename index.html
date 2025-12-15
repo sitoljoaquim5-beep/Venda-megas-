@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venda de Megas Vodacom</title>
+<style>
+body { font-family: Arial, sans-serif; background:#f4f6f8; margin:0; padding:0; }
+header { background:#e60000; color:#fff; padding:15px; text-align:center; }
+.container { padding:20px; }
+.card { background:#fff; border-radius:8px; padding:15px; margin-bottom:15px; box-shadow:0 2px 6px rgba(0,0,0,.1); }
+h2 { color:#e60000; }
+button { background:#e60000; color:#fff; border:none; padding:10px 15px; border-radius:5px; cursor:pointer; }
+button:hover { opacity:.9; }
+input, select { width:100%; padding:8px; margin:6px 0; }
+footer { text-align:center; padding:10px; font-size:14px; color:#555; }
+</style>
+</head>
+<body>
+<header>
+<h1>Venda de Megas Vodacom</h1>
+<p>Atendimento rápido e seguro</p>
+</header>
+
+<div class="container">
+<div class="card">
+<h2>Comprar Mega</h2>
+<form action="/pedido" method="POST" enctype="multipart/form-data">
+  <label>Pacote</label>
+  <select name="pacote" required>
+    <option>1200MB - 20MT</option>
+    <option>1500MB - 25MT</option>
+    <option>1800MB - 30MT</option>
+    <option>2450MB - 40MT</option>
+    <option>4900MB - 80MT</option>
+    <option>8300MB - 140MT</option>
+    <option>1GB - 17MT</option>
+    <option>5GB - 85MT</option>
+    <option>20GB - 340MT</option>
+    <option>Mensal Diamante 10.8GB - 249MT</option>
+    <option>Chamadas Ilimitadas 26.5GB - 700MT</option>
+  </select>
+
+  <label>Número Vodacom</label>
+  <input type="text" name="numero" required placeholder="84xxxxxxx" />
+
+  <label>Comprovativo</label>
+  <input type="file" name="comprovativo" required />
+
+  <button type="submit">Enviar Pedido</button>
+</form>
+</div>
+
+<div class="card">
+<h2>Contactos</h2>
+<p>📞 848435732 / 870737473</p>
+<p>👤 Joaquim Sitol</p>
+</div>
+</div>
+
+<footer>
+© 2025 Venda de Megas Vodacom
+</footer>
+</body>
+</html>
