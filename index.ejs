@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Megas Diário Vodacom</title>
+<link rel="stylesheet" href="/public/style.css">
+</head>
+<body>
+
+<header>
+<h1>📶 Megas Diário Vodacom</h1>
+<p>Venda de Megas Diário</p>
+</header>
+
+<div id="pagamentos">
+Formas de pagamento: M-Pesa 848435732 | eMola 870737473
+</div>
+
+<h2>📦 Pacotes de Internet Diário</h2>
+
+<table>
+<tr><th>Pacote</th><th>Preço</th></tr>
+<tr><td>1200MB</td><td>20 MT</td></tr>
+<tr><td>1500MB</td><td>25 MT</td></tr>
+<tr><td>1800MB</td><td>30 MT</td></tr>
+<tr><td>2450MB</td><td>40 MT</td></tr>
+<tr><td>4900MB</td><td>80 MT</td></tr>
+<tr><td>8300MB</td><td>140 MT</td></tr>
+</table>
+
+<h3>💶 Pacotes Grandes (Opcional)</h3>
+<ul>
+<li>600MB → 10 MT</li>
+<li>1GB → 17 MT</li>
+<li>2GB → 34 MT</li>
+<li>3GB → 51 MT</li>
+<li>4GB → 68 MT</li>
+<li>5GB → 85 MT</li>
+<li>6GB → 102 MT</li>
+<li>7GB → 119 MT</li>
+<li>8GB → 136 MT</li>
+<li>9GB → 153 MT</li>
+<li>10GB → 170 MT</li>
+<li>15GB → 255 MT</li>
+<li>20GB → 340 MT</li>
+</ul>
+
+<h2>Comprar Megas Diário</h2>
+<form action="/comprar" method="POST" enctype="multipart/form-data">
+  <input type="text" name="numero" placeholder="Número que vai receber os megas" required><br><br>
+
+  <select name="pacote" required>
+    <option value="1200MB → 20 MT">1200MB → 20 MT</option>
+    <option value="1500MB → 25 MT">1500MB → 25 MT</option>
+    <option value="1800MB → 30 MT">1800MB → 30 MT</option>
+    <option value="2450MB → 40 MT">2450MB → 40 MT</option>
+    <option value="4900MB → 80 MT">4900MB → 80 MT</option>
+    <option value="8300MB → 140 MT">8300MB → 140 MT</option>
+  </select><br><br>
+
+  <select name="pagamento" required>
+    <option value="M-Pesa 848435732">M-Pesa 848435732</option>
+    <option value="eMola 870737473">eMola 870737473</option>
+  </select><br><br>
+
+  <input type="file" name="comprovativo" required><br><br>
+  <button type="submit">Enviar Pedido</button>
+</form>
+
+<a href="/login">🔐 Painel Admin</a>
+
+<a href="https://wa.me/258848435732" target="_blank" id="whatsapp">💬</a>
+
+</body>
+</html>

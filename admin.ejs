@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Painel Admin</title>
+<link rel="stylesheet" href="/public/style.css">
+</head>
+<body>
+<header>
+<h1>📊 Painel Administrativo</h1>
+</header>
+
+<% if(!pedidos || pedidos.length === 0){ %>
+<p>Nenhum pedido enviado ainda.</p>
+<% } else { %>
+<table>
+<tr>
+<th>ID</th>
+<th>Número</th>
+<th>Pacote</th>
+<th>Pagamento</th>
+<th>Comprovativo</th>
+<th>Status</th>
+<th>Aprovar</th>
+<th>Data/Hora</th>
+</tr>
+<% pedidos.forEach(p => { %>
+<tr>
+<td><%= p.id %></td>
+<td><%= p.numero %></td>
+<td><%= p.pacote %></td>
+<td><%= p.pagamento %></td>
+<td><a href="/uploads/<%= p.file %>" target="_blank">📎 Ver</a></td>
+<td><%= p.status %></td>
+<td>
+<% if(p.status === "Pendente"){ %>
+<a href="/aprovar/<%= p.id %>" class="button">Aprovar</a>
+<% } else { %>✔️<% } %>
+</td>
+<td><%= p.time %></td>
+</tr>
+<% }) %>
+</table>
+<% } %>
+</body>
+</html>
+
